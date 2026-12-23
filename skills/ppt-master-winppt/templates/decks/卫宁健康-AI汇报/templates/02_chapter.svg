@@ -39,9 +39,9 @@
     <circle id="win_atom_11" cx="1080" cy="520" r="100" fill="#D97757" fill-opacity="0.05"/>
     
     <!-- 章节编号背景 -->
-    <text id="win_atom_12" x="640" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="200" font-weight="bold" fill="#FFFFFF" fill-opacity="0.03">
+    <g id="win_atom_12_watermark" data-pptx-role="watermark" data-pptx-bounds="0 0 1280 720"><text id="win_atom_12" x="640" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="200" font-weight="bold" fill="#FFFFFF" fill-opacity="0.03">
         {{CHAPTER_NUM}}
-    </text>
+    </text></g>
     
     <!-- SECTION 标签 -->
     <text id="win_atom_13" x="640" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="500" fill="#D97757" letter-spacing="4">

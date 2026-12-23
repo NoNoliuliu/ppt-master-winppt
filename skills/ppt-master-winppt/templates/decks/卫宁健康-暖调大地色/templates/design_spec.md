@@ -36,9 +36,7 @@ page_count: 5
 3. **Gold Highlights**: Golden decorative elements for premium corporate feel
 4. **Skyline Decoration**: Abstract city skyline patterns at the bottom
 
-***
-
-## II. Canvas Specification
+### Canvas Specification
 
 | Property              | Value                            |
 | --------------------- | -------------------------------- |
@@ -48,9 +46,7 @@ page_count: 5
 | **Page Margins**      | Left/right 60px, top/bottom 40px |
 | **Content Safe Area** | x: 60-1220, y: 100-660           |
 
-***
-
-## III. Color Scheme
+## II. Color Scheme
 
 ### Primary Colors (Red Theme)
 
@@ -80,9 +76,7 @@ Gold gradient: #C49A3D →#D4A84B →#C49A3D (decorative use)
 Bottom bar gradient: #C90000 →#DA4F3D (horizontal)
 ```
 
-***
-
-## IV. Typography System
+## III. Typography
 
 ### Font Stack
 
@@ -101,9 +95,7 @@ Bottom bar gradient: #C90000 →#DA4F3D (horizontal)
 | Sub   | Notes/sources         | 13px | Regular |                     |
 | XS    | Page number/copyright | 11px | Regular |                     |
 
-***
-
-## V. Core Visual Elements
+## IV. Signature Design Elements
 
 ### 1. Bottom Red Bar
 
@@ -132,7 +124,17 @@ Horizontal gold line for visual separation:
 <line x1="100" y1="600" x2="1180" y2="600" stroke="#D4A84B" stroke-width="1" stroke-opacity="0.3"/>
 ```
 
-***
+## V. Page Roster
+
+Original visual content is preserved; empty Master/Layout identities provide a stable structured package without relocating artwork. Templates are references for authoring, not permission to invent source facts.
+
+| File | Master | Layout | Page role |
+|---|---|---|---|
+| `01_cover.svg` | win_4 | win_4_1 | Cover |
+| `02_chapter.svg` | win_4 | win_4_2 | Section header |
+| `02_toc.svg` | win_4 | win_4_3 | Agenda |
+| `03_content.svg` | win_4 | win_4_4 | Title and open content |
+| `99_ending.svg` | win_4 | win_4_5 | Closing |
 
 ## VI. Page Types
 
@@ -206,8 +208,6 @@ Horizontal gold line for visual separation:
   - Chapter description (gray, 13px)
 - Bottom-right: Circular decorative pattern (red, semi-transparent)
 
-***
-
 ## VII. Logo Usage Guidelines
 
 | File            | Applicable Context      | Notes         |
@@ -221,8 +221,6 @@ Horizontal gold line for visual separation:
 - Content page header: Width 160-200px
 - Ending page: Width 200-220px
 
-***
-
 ## VIII. Spacing Specification
 
 | Element                   | Value   |
@@ -234,8 +232,6 @@ Horizontal gold line for visual separation:
 | Header bar height         | 80-90px |
 | Light accent strip height | 15px    |
 | Bottom red bar height     | 80px    |
-
-***
 
 ## IX. SVG Technical Constraints
 
@@ -253,8 +249,6 @@ Horizontal gold line for visual separation:
 - `foreignObject`, `textPath`, `animate*`
 - `rgba()` color format
 - `<g opacity="...">` (group opacity)
-
-***
 
 ## X. Placeholder Specification
 
@@ -278,15 +272,3 @@ Horizontal gold line for visual separation:
 | `{{CONTACT_INFO}}`     | Contact information  |
 | `{{TOC_ITEM_N_TITLE}}` | TOC item title       |
 | `{{TOC_ITEM_N_DESC}}`  | TOC item description |
-
-## Migration Roster
-
-Original visual content is preserved; empty Master/Layout identities provide a stable structured package without relocating artwork. Templates are references for authoring, not permission to invent source facts.
-
-| File | Master | Layout |
-|---|---|---|
-| `01_cover.svg` | win_4 | win_4_1 |
-| `02_chapter.svg` | win_4 | win_4_2 |
-| `02_toc.svg` | win_4 | win_4_3 |
-| `03_content.svg` | win_4 | win_4_4 |
-| `99_ending.svg` | win_4 | win_4_5 |

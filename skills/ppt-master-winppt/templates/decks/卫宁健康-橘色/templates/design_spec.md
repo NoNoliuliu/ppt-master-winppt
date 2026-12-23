@@ -36,9 +36,7 @@ page_count: 5
 3. **Gradient Color Bands**: Deep-to-light transitions symbolize professional trust and corporate stability
 4. **Wave Patterns**: Abstract flowing elements representing healthcare and innovation
 
-***
-
-## II. Canvas Specification
+### Canvas Specification
 
 | Property              | Value                            |
 | --------------------- | -------------------------------- |
@@ -48,9 +46,7 @@ page_count: 5
 | **Page Margins**      | Left/right 60px, top/bottom 40px |
 | **Content Safe Area** | x: 60-1220, y: 100-660           |
 
-***
-
-## III. Color Scheme
+## II. Color Scheme
 
 ### Primary Colors (Orange Theme)
 
@@ -80,9 +76,7 @@ Primary gradient: #CE704B →#CE704B (deep →light, used for header bars, color
 Gold gradient: #C49A3D →#D4A84B →#E8C675 (decorative use)
 ```
 
-***
-
-## IV. Typography System
+## III. Typography
 
 ### Font Stack
 
@@ -101,9 +95,7 @@ Gold gradient: #C49A3D →#D4A84B →#E8C675 (decorative use)
 | Sub   | Notes/sources         | 13px | Regular |                     |
 | XS    | Page number/copyright | 11px | Regular |                     |
 
-***
-
-## V. Core Visual Elements
+## IV. Signature Design Elements
 
 ### 1. Rectangular Header Bars
 
@@ -132,7 +124,17 @@ Small circle elements for decorative purposes:
 <circle cx="x" cy="y" r="3" fill="#D4A84B" fill-opacity="0.6"/>
 ```
 
-***
+## V. Page Roster
+
+Original visual content is preserved; empty Master/Layout identities provide a stable structured package without relocating artwork. Templates are references for authoring, not permission to invent source facts.
+
+| File | Master | Layout | Page role |
+|---|---|---|---|
+| `01_cover.svg` | win_2 | win_2_1 | Cover |
+| `02_chapter.svg` | win_2 | win_2_2 | Section header |
+| `02_toc.svg` | win_2 | win_2_3 | Agenda |
+| `03_content.svg` | win_2 | win_2_4 | Title and open content |
+| `99_ending.svg` | win_2 | win_2_5 | Closing |
 
 ## VI. Page Types
 
@@ -186,8 +188,6 @@ Small circle elements for decorative purposes:
 - Right: TOC item text
 - Bottom: Wave decoration
 
-***
-
 ## VII. Logo Usage Guidelines
 
 | File            | Applicable Context      | Notes         |
@@ -201,8 +201,6 @@ Small circle elements for decorative purposes:
 - Content page header: Width 160-200px
 - Ending page: Width 200-220px
 
-***
-
 ## VIII. Spacing Specification
 
 | Element                   | Value   |
@@ -213,8 +211,6 @@ Small circle elements for decorative purposes:
 | Card border radius        | 12px    |
 | Header bar height         | 80-90px |
 | Light accent strip height | 15px    |
-
-***
 
 ## IX. SVG Technical Constraints
 
@@ -232,8 +228,6 @@ Small circle elements for decorative purposes:
 - `foreignObject`, `textPath`, `animate*`
 - `rgba()` color format
 - `<g opacity="...">` (group opacity)
-
-***
 
 ## X. Placeholder Specification
 
@@ -256,15 +250,3 @@ Small circle elements for decorative purposes:
 | `{{CONTACT_INFO}}`     | Contact information  |
 | `{{TOC_ITEM_N_TITLE}}` | TOC item title       |
 | `{{TOC_ITEM_N_DESC}}`  | TOC item description |
-
-## Migration Roster
-
-Original visual content is preserved; empty Master/Layout identities provide a stable structured package without relocating artwork. Templates are references for authoring, not permission to invent source facts.
-
-| File | Master | Layout |
-|---|---|---|
-| `01_cover.svg` | win_2 | win_2_1 |
-| `02_chapter.svg` | win_2 | win_2_2 |
-| `02_toc.svg` | win_2 | win_2_3 |
-| `03_content.svg` | win_2 | win_2_4 |
-| `99_ending.svg` | win_2 | win_2_5 |

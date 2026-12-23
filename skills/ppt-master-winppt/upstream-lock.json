@@ -1,8 +1,8 @@
 {
-  "local_version": "2.4.0",
+  "local_version": "2.5.0",
   "upstream_repository": "https://github.com/hugohe3/ppt-master",
-  "upstream_tag": "v6.10.0",
-  "upstream_commit": "d8f704bc8c1552d53a8769b55d1eecd22c782042",
+  "upstream_tag": "v8.0.2",
+  "upstream_commit": "55c6df11c0f2655093904960d2f6692027ae124f",
   "baseline_version": "1.0.2",
   "baseline_registry_hash": "894821d760fc87dbce7e29e390021f800e60b2cccd09d98fe1f4f61d0971861d",
   "local_contract": "references/win-local.md",

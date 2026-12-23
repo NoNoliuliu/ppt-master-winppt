@@ -19,7 +19,7 @@ page_count: 5
 > 适用于医疗信息化汇报、智慧医院建设方案、医疗AI产品发布、医疗行业峰会等场景。
 ---
 
-## I. 模板概述
+## I. Template Overview
 
 | 属性      | 描述                                            |
 | -------------- | ------------------------------------------------------ |
@@ -28,9 +28,7 @@ page_count: 5
 | **设计风格** | 专业医疗、科技感、现代化、结论先行|
 | **主题模式** | 混合主题（深色封面/章节页+ 浅色内容页） |
 
----
-
-## II. 画布规格
+### 画布规格
 
 | 属性      | 值                        |
 | -------------- | ----------------------------- |
@@ -42,12 +40,10 @@ page_count: 5
 | **标题区域** | y: 50-100                     |
 | **网格基准**  | 40px                          |
 
----
-
-## III. 配色方案
+## II. Color Scheme
 
 ### 主色调
-| 角色             | 值      | 说明                            |
+| Role             | 值      | 说明                            |
 | ---------------- | ----------- | -------------------------------- |
 | **卫宁蓝** | `#1565C0` | 品牌主色，标题强调，关键数据 |
 | **深蓝背景** | `#1A1A2E` | 封面背景，正文文本，图表基底 |
@@ -57,16 +53,14 @@ page_count: 5
 
 ### 中性色
 
-| 角色           | 值      | 用途                 |
+| Role           | 值      | 用途                 |
 | -------------- | ----------- | ---------------------- |
 | **云白** | `#F8FAFC`  | 卡片背景        |
 | **边框灰** | `#E2E8F0`  | 卡片边框，分隔线 |
 | **板岩灰** | `#64748B`   | 次要文本，图表标签|
 | **纯白** | `#FFFFFF`   | 页面背景        |
 
----
-
-## IV. 字体系统
+## III. Typography
 
 ### 字体栈
 **字体栈**: `Microsoft YaHei, PingFang SC, Arial, sans-serif`
@@ -84,9 +78,7 @@ page_count: 5
 | Label    | 标签文本       | 14px   | 500     |
 | Sub      | 图表标签/脚注 | 12-14px | Regular |
 
----
-
-## V. 核心设计原则
+## IV. Signature Design Elements
 
 ### 顶级咨询风格
 
@@ -96,7 +88,17 @@ page_count: 5
 4. **MECE原则**: 相互独立，完全穷尽
 5. **专业留白**: 内容占比 < 65%，让信息"呼吸"
 
----
+## V. Page Roster
+
+Original visual content is preserved; empty Master/Layout identities provide a stable structured package without relocating artwork. Templates are references for authoring, not permission to invent source facts.
+
+| File | Master | Layout | Page role |
+|---|---|---|---|
+| `01_cover.svg` | win_1 | win_1_1 | Cover |
+| `02_chapter.svg` | win_1 | win_1_2 | Section header |
+| `02_toc.svg` | win_1 | win_1_3 | Agenda |
+| `03_content.svg` | win_1 | win_1_4 | Title and open content |
+| `99_ending.svg` | win_1 | win_1_5 | Closing |
 
 ## VI. 页面结构
 
@@ -117,7 +119,6 @@ page_count: 5
 - **卡片边框**: 浅灰 (`#E2E8F0`)
 - **卡片阴影**: 柔和阴影效果
 - **网格装饰线**: 深色封面上的白色低透明度网格
----
 
 ## VII. 页面类型
 
@@ -159,8 +160,6 @@ page_count: 5
 - 居中感谢信息
 - 联系方式
 
----
-
 ## VIII. 常用组件
 
 ### 卡片样式
@@ -187,8 +186,6 @@ page_count: 5
 <circle cx="130" cy="250" r="35" fill="#10B981" fill-opacity="0.1"/>
 ```
 
----
-
 ## IX. 间距规范
 
 | 元素          | 值 |
@@ -198,8 +195,6 @@ page_count: 5
 | 卡片圆角 | 8-12px |
 | 卡片内边距    | 30px   |
 | 网格基准        | 40px   |
-
----
 
 ## X. SVG技术约束
 
@@ -225,8 +220,6 @@ page_count: 5
 | `{{THANK_YOU}}`    | 感谢信息  |
 | `{{CONTACT_INFO}}` | 主要联系方式 |
 
----
-
 ## XII. 使用说明
 
 1. 将模板复制到项目目录
@@ -234,16 +227,3 @@ page_count: 5
 3. **标题即为核心结论** → 确保每页都有清晰的结论
 4. 使用三种强调色区分内容类型（绿色=推荐，蓝色=流程，橙色=强调）
 5. 通过执行器角色生成最终SVG
-
-
-## Migration Roster
-
-Original visual content is preserved; empty Master/Layout identities provide a stable structured package without relocating artwork. Templates are references for authoring, not permission to invent source facts.
-
-| File | Master | Layout |
-|---|---|---|
-| `01_cover.svg` | win_1 | win_1_1 |
-| `02_chapter.svg` | win_1 | win_1_2 |
-| `02_toc.svg` | win_1 | win_1_3 |
-| `03_content.svg` | win_1 | win_1_4 |
-| `99_ending.svg` | win_1 | win_1_5 |

@@ -19,13 +19,13 @@
   <path id="win_atom_5" d="M0,695 Q200,680 400,695 T800,680 T1200,695 L1280,695 L1280,720 L0,720 Z" fill="#FFFFFF" fill-opacity="0.05"/>
   
   <!-- 左侧大号半透明章节编号 -->
-  <text id="win_atom_6" x="60" y="580" fill="#FFFFFF" fill-opacity="0.06" font-family="Arial, sans-serif" font-size="400" font-weight="bold">{{CHAPTER_NUM}}</text>
+  <g id="win_atom_6_watermark" data-pptx-role="watermark" data-pptx-bounds="0 0 1280 720"><text id="win_atom_6" x="60" y="580" fill="#FFFFFF" fill-opacity="0.06" font-family="Arial, sans-serif" font-size="400" font-weight="bold">{{CHAPTER_NUM}}</text></g>
   
   <!-- 金色装饰竖线 -->
   <rect id="win_atom_7" x="60" y="200" width="4" height="120" fill="#D4A84B"/>
   
   <!-- CHAPTER 标签 -->
-  <text id="win_atom_8" x="80" y="240" fill="#D4A84B" font-family="Arial, sans-serif" font-size="16" font-weight="bold" letter-spacing="4">CHAPTER</text>
+  <text id="win_atom_8" x="80" y="230" fill="#D4A84B" font-family="Arial, sans-serif" font-size="16" font-weight="bold" letter-spacing="4">CHAPTER</text>
   
   <!-- 章节编号 -->
   <text id="win_atom_9" x="80" y="300" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="72" font-weight="bold">{{CHAPTER_NUM}}</text>
